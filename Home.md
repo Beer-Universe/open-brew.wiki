@@ -11,4 +11,6 @@ All field descriptions use the format `name` `type`:`description`
 `type` `string`: Brew type, i. e. "Amber Lager. Do we need an enumeration here?  
 `name` `array` [Multi language texts](#multi-language-texts)): Name of the recipe in multiple languages
 
+## Recurring Types
+
 #### Multi language texts
