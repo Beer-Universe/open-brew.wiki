@@ -1,1 +1,0 @@
-Provides information about the author of the recipe
