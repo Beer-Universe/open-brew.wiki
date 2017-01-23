@@ -6,7 +6,7 @@ All field descriptions use the format `name` `type`: Description Text
 #### Document Body  
 `openBrewVersion` `string`: Defines the version of the Open Brew Format, i. e. "1.0.0"  
 `encoding` `string` : Defines the encoding of the current json document, standard ist "UTF-8"  
-`recipes` `array` : An array containing the beer recipes
+`recipes` `array` [Recipe](#Recipe) : An array containing the beer recipes
 
 #### Recipe
 `version` `number`: Defines the version of the recipe. Every change increases the value by 1  
