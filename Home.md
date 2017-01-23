@@ -13,6 +13,7 @@ All field descriptions use the format `name` `type`: Description Text
 `type` `string`: Brew type, i. e. "Amber Lager. Do we need an enumeration here?  
 `name` `array` [Multi language texts](#multi-language-texts): Name of the recipe in multiple languages  
 `author` `object`: Provides information about the author of the current recipe  
+`expectedResult` `object`: Defines some attributes of the expected result. Such as amount of brewed beer, etc.  
 
 #### Author
 `alias` `string`: The brewer alias of the author  
