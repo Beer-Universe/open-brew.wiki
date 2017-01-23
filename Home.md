@@ -1,5 +1,5 @@
 #Open Brew Format Description
-All field descriptions use the format `name` `type`:`description`
+All field descriptions use the format `name` `type`: Description Text
 
 #### Document Body  
 `openBrewVersion` `string`: Defines the version of the Open Brew Format, i. e. "1.0.0"  
