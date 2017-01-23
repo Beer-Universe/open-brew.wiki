@@ -9,4 +9,6 @@ All field descriptions use the format `name` `type`:`description`
 #### Recipe
 `version` `number`: Defines the version of the recipe. Every change increases the value by 1  
 `type` `string`: Brew type, i. e. "Amber Lager. Do we need an enumeration here?  
-`name` `array`: Name of the recipe in multiple languages
+`name` `array [Multi language texts](#multi-language-texts))`: Name of the recipe in multiple languages
+
+#### Multi language texts
