@@ -15,10 +15,10 @@ All field descriptions use the format `name` `type`: Description Text
 `author` `object`: Provides information about the author of the current recipe  
 
 #### Author
-`alias` `string`: The brewer alias of the author
-`forename` `string`: Forename of the author
-`surname` `string`: Surname of the author
-`url` `string`: Homepage of the author
+`alias` `string`: The brewer alias of the author  
+`forename` `string`: Forename of the author  
+`surname` `string`: Surname of the author  
+`url` `string`: Homepage of the author  
 
 ## Recurring Types
 
