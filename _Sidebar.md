@@ -1,4 +1,0 @@
-* Home
-* Recipes
-* * Recipe
-* * * Author
