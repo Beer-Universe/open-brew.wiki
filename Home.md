@@ -1,6 +1,8 @@
 #Open Brew Format Description
 All field descriptions use the format `name` `type`: Description Text
 
+## Objects in order of apperance
+
 #### Document Body  
 `openBrewVersion` `string`: Defines the version of the Open Brew Format, i. e. "1.0.0"  
 `encoding` `string` : Defines the encoding of the current json document, standard ist "UTF-8"  
