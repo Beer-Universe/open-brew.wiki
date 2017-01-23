@@ -12,6 +12,13 @@ All field descriptions use the format `name` `type`: Description Text
 `version` `number`: Defines the version of the recipe. Every change increases the value by 1  
 `type` `string`: Brew type, i. e. "Amber Lager. Do we need an enumeration here?  
 `name` `array` [Multi language texts](#multi-language-texts): Name of the recipe in multiple languages  
+`author` `object`: Provides information about the author of the current recipe  
+
+#### Author
+`alias` `string`: The brewer alias of the author
+`forename` `string`: Forename of the author
+`surname` `string`: Surname of the author
+`url` `string`: Homepage of the author
 
 ## Recurring Types
 
