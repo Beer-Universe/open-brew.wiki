@@ -17,21 +17,21 @@ Some elements need a concrete specification of their unit types. The supported u
 ## Elements in order of their apperance
 
 #### Document Body  
-| openBrewVersion    | string | Defines the version of the Open Brew Format (major.minor.patch)                          |
-|--------------------|--------|------------------------------------------------------------------------------------------|
-| encoding           | string | Defines the encoding of the current json document, standard ist "UTF-8"                  |
-| recipeName         | string | The Name of the beer brewing recipe                                                      |
-| recipeVersion      | int    | Defines the version of the recipe. Every change increases the value by 1, beginning by 1 |
-| brewStyle          | string | Brew style, i. e. "Amber Lager". Freetext, too much variations here                      |
-| descriptions       | array  |                                                                                          |
-| totalAmount        | object |                                                                                          |
-| originalWort       | object |                                                                                          |
-| hightGravityFactor | object |                                                                                          |
-| bitterness         | object |                                                                                          |
-| carbonDioxide      | object |                                                                                          |
-| author             | object | Provides information about the author of the current recipe                              |
-| ingredients        | object |                                                                                          |
-| brewSteps          | array  |                                                                                          |
+| openBrewVersion    | string                                              | Defines the version of the Open Brew Format (major.minor.patch)                                                                    |
+|--------------------|-----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| encoding           | string                                              | Defines the encoding of the current json document, standard ist "UTF-8"                                                            |
+| recipeName         | string                                              | The Name of the beer brewing recipe                                                                                                |
+| recipeVersion      | int                                                 | Defines the version of the recipe. Every change increases the value by 1, beginning by 1                                           |
+| brewStyle          | string                                              | Brew style, i. e. "Amber Lager". Freetext, too much variations here                                                                |
+| descriptions       | array (Multi language texts)[#multi-language-texts] | Describe your recipe in a few words. Muliple languages supported                                                                   |
+| totalAmount        | object (Amount)[#amount]                            | Describes how much beer is being expected at the end of the day                                                                    |
+| originalWort       | object (Amount)[#amount]                            | The amount of original wort in your maish. Nearly always describes in percent                                                      |
+| hightGravityFactor | object (Amount)[#amount]                            | Brew kettle too small? Raise this value to brew a concentrate that will be thinned down afterwards. Describes in percent           |
+| bitterness         | object (Amount)[#amount]                            | Describes the bitterness of your beer. IBU is the unit                                                                             |
+| carbonDioxide      | object (Amount)[#amount]                            | The little thing, that makes you burp comes up with that likely name. It's preferred to define it in gram per liter                |
+| author             | object (Author)[#author]                            | Provides information about the author of the current recipe                                                                        |
+| ingredients        | object (Ingredients)[#ingredients]                  | Provides every commodity you need to start brewing                                                                                 |
+| brewSteps          | array (Brew Steps)[#brew-steps]                     | Describes the hard way to glory. The steps to your own beer. And that manual and also fully automated. Automated is not so hard ;) |
 
 #### Author
 | Element  | Type   | Description                    |
