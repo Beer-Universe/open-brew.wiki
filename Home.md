@@ -11,6 +11,7 @@ Some elements need a concrete specification of their unit types. The supported u
 | ratioUnit  | string | gramPerLiter, percent             |
 | tempUnit   | string | celsius, fahrenheit, kelvin       |
 | timeUnit   | string | hour, minute, second, millisecond |
+| tasteUnit  | string | ibu                               |
 
 ## Elements in order of their apperance
 
