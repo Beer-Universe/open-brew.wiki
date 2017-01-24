@@ -26,5 +26,7 @@ Here we go with some documentation. Each field will appear by it's name, type an
 ## Recurring Types
 
 #### Multi language texts
-`language` `string`: Defines the language by ISO 639-1, i. e. "en"  
-`text` `string`: The text value in the specified language  
+| Element  | Type   | Description                                   |
+|----------|--------|-----------------------------------------------|
+| language | string | Defines the language by ISO 639-1, i. e. "en" |
+| text     | string | The text value in the specified language      |
