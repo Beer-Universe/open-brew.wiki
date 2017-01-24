@@ -1,5 +1,5 @@
 #Open Brew Format Description
-All field descriptions use the format `name` `type`: Description Text
+Here we go with some documentation. Each field will appear by it's name, type and description.
 
 ## Elements in order of their apperance
 
