@@ -17,6 +17,7 @@ Some elements need a concrete specification of their unit types. The supported u
 ## Elements in order of their apperance
 
 #### Document Body  
+| Element  | Type   | Description                    |
 | openBrewVersion    | string                                                | Defines the version of the Open Brew Format (major.minor.patch)                                                                    |
 |--------------------|-------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | encoding           | string                                                | Defines the encoding of the current json document, standard ist "UTF-8"                                                            |
