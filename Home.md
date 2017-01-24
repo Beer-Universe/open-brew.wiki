@@ -6,10 +6,10 @@ Some elements need a concrete specification of their unit types. The supported u
 
 | Element    | Type   | Possible Values             |
 |------------|--------|-----------------------------|
-| volumeUnit | string |  liter, milliliter          |
-| weightUnit | string | kilogram, gram              |
-| ratioUnit  | string | gramPerLiter, percent       |
-| tempUnit   | string | celsius, fahrenheit, kelvin |  
+| `volumeUnit `| string |  liter, milliliter          |
+| `weightUnit `| string | kilogram, gram              |
+| `ratioUnit  `| string | gramPerLiter, percent       |
+| `tempUnit   `| string | celsius, fahrenheit, kelvin |  
 
 ## Elements in order of their apperance
 
