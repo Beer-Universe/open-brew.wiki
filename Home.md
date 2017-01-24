@@ -35,14 +35,15 @@ Some elements need a concrete specification of their unit types. The supported u
 | brewSteps          | array   [Brew Steps](#brew-steps)                     | Describes the hard way to glory. The steps to your own beer. And that manual and also fully automated. Automated is not so hard ;) |
 
 #### Author
-| Element  | Type   | Description                    |
-|----------|--------|--------------------------------|
-| alias    | string | The brewer alias of the author |
-| forename | string | Forename of the author         |
-| surname  | string | Surname of the author          |
-| url      | string | Homepage of the author         |
-
-
+| Element    | Type                         | Description                                                          |
+|------------|------------------------------|----------------------------------------------------------------------|
+| private    | boolean                      | Indicates if the author is a private or commercial brewer            |
+| brewery    | string                       | Name of the brewery                                                  |
+| brewMaster | string                       | Full name of the brew master, i. e. "Hannes Pfaffenhuber"            |
+| url        | string                       | A valid url to the authors homepage, i. e. "http://holdmybeer.de"    |
+| phone      | string                       | The phone number with country code, i. e. "+49 911 123456789"        |
+| address    | object   [Address](#address) | The full address of the brewery or the private brewmaster            |
+| geo        | object [Geo](#geo)           | Provides geo coordinates of the address for displaying at maps, etc. |
 
 ## Recurring Types
 
