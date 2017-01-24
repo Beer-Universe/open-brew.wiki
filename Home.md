@@ -53,3 +53,7 @@ Some elements need a concrete specification of their unit types. The supported u
 | text     | string | The text value in the specified language      |
 
 #### Amount
+| Element       | Type   | Description                                                                                            |
+|---------------|--------|--------------------------------------------------------------------------------------------------------|
+| amout         | number | A double-precision floating point number representing the value                                        |
+| {current}Unit | string | The unit type of the amount. For possible element names and  values see [Units](#supported-unit-types) |
