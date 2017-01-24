@@ -12,7 +12,7 @@ Some elements need a concrete specification of their unit types. The supported u
 | tempUnit   | string | celsius, fahrenheit, kelvin       |
 | timeUnit   | string | hour, minute, second, millisecond |
 | tasteUnit  | string | ibu                               |
-| measureUnit| string | dh, ppm                           |
+| chemicalUnit| string | dh, ppm                           |
 
 ## Elements in order of their apperance
 
