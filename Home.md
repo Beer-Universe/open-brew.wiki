@@ -11,11 +11,13 @@ Here we go with some documentation. Each field will appear by it's name, type an
 | recipes         | array [Recipe](#Recipe) | An array containing the beer recipes                                    |
 
 #### Recipe
-`version` `number`: Defines the version of the recipe. Every change increases the value by 1  
-`type` `string`: Brew type, i. e. "Amber Lager. Do we need an enumeration here?  
-`name` `array` [Multi language texts](#multi-language-texts): Name of the recipe in multiple languages  
-`author` `object`: Provides information about the author of the current recipe  
-`expectedResult` `object`: Defines some attributes of the expected result. Such as amount of brewed beer, etc.  
+| Element        | Type   | Description                                                                         |
+|----------------|--------|-------------------------------------------------------------------------------------|
+| version        | int    | Defines the version of the recipe. Every change increases the value by 1            |
+| type           | string | Brew type, i. e. "Amber Lager. Do we need an enumeration here?                      |
+| name           | array  | Multi language texts: Name of the recipe in multiple languages                      |
+| author         | object | Provides information about the author of the current recipe                         |
+| expectedResult | object | Defines some attributes of the expected result. Such as amount of brewed beer, etc. |  
 
 #### Author
 `alias` `string`: The brewer alias of the author  
