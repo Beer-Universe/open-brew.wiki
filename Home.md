@@ -17,20 +17,21 @@ Some elements need a concrete specification of their unit types. The supported u
 ## Elements in order of their apperance
 
 #### Document Body  
-| Element         | Type                    | Description                                                             |
-|-----------------|-------------------------|-------------------------------------------------------------------------|
-| openBrewVersion | string                  | Defines the version of the Open Brew Format (major.minor.patch)              |
-| encoding        | string                  | Defines the encoding of the current json document, standard ist "UTF-8" |
-| recipes         | array [Recipe](#Recipe) | An array containing the beer recipes                                    |
-
-#### Recipe
-| Element        | Type                                                | Description                                                                         |
-|----------------|-----------------------------------------------------|-------------------------------------------------------------------------------------|
-| version        | int                                                 | Defines the version of the recipe. Every change increases the value by 1, beginning by 1            |
-| type           | string                                              | Brew type, i. e. "Amber Lager. Do we need an enumeration here?                      |
-| name           | array [Multi Language Texts](#multi-language-texts) | Multi language texts: Name of the recipe in multiple languages                      |
-| author         | object,[Expected Result](#Expected-Result)          | Provides information about the author of the current recipe                         |
-| expectedResult | object                                              | Defines some attributes of the expected result. Such as amount of brewed beer, etc. |
+| openBrewVersion    | string | Defines the version of the Open Brew Format (major.minor.patch)                          |
+|--------------------|--------|------------------------------------------------------------------------------------------|
+| encoding           | string | Defines the encoding of the current json document, standard ist "UTF-8"                  |
+| recipeName         | string | The Name of the beer brewing recipe                                                      |
+| recipeVersion      | int    | Defines the version of the recipe. Every change increases the value by 1, beginning by 1 |
+| brewStyle          | string | Brew style, i. e. "Amber Lager". Freetext, too much variations here                      |
+| descriptions       | array  |                                                                                          |
+| totalAmount        | object |                                                                                          |
+| originalWort       | object |                                                                                          |
+| hightGravityFactor | object |                                                                                          |
+| bitterness         | object |                                                                                          |
+| carbonDioxide      | object |                                                                                          |
+| author             | object | Provides information about the author of the current recipe                              |
+| ingredients        | object |                                                                                          |
+| brewSteps          | array  |                                                                                          |
 
 #### Author
 | Element  | Type   | Description                    |
