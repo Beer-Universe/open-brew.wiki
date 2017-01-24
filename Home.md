@@ -41,29 +41,7 @@ Some elements need a concrete specification of their unit types. The supported u
 | surname  | string | Surname of the author          |
 | url      | string | Homepage of the author         |
 
-#### Expected Result
-			"expectedResult": {
-				"totalAmount": {
-					"amount": 20,
-					"unit": "litre",
-					"display": "L"
-				},
-				"originalExtract": {
-					"amount": 13.5,
-					"unit": "percent",
-					"display": "°P"
-				},
-				"bitterness": {
-					"amount": 26,
-					"unit": "ibu"
-				},
-				"colourEbc": 20.7,
-				"carbonDioxide": {
-					"amount": 5,
-					"unit": "gramsPerLitre",
-					"display": "g/Liter"
-				}
-			}
+
 
 ## Recurring Types
 
