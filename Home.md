@@ -17,9 +17,9 @@ Some elements need a concrete specification of their unit types. The supported u
 ## Elements in order of their apperance
 
 #### Document Body  
-| Element  | Type   | Description                    |
-| openBrewVersion    | string                                                | Defines the version of the Open Brew Format (major.minor.patch)                                                                    |
+| Element            | Type                                                  | Description                                                                                                                        |
 |--------------------|-------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| openBrewVersion    | string                                                | Defines the version of the Open Brew Format (major.minor.patch)                                                                    |
 | encoding           | string                                                | Defines the encoding of the current json document, standard ist "UTF-8"                                                            |
 | recipeName         | string                                                | The Name of the beer brewing recipe                                                                                                |
 | recipeVersion      | int                                                   | Defines the version of the recipe. Every change increases the value by 1, beginning by 1                                           |
