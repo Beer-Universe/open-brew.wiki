@@ -2,7 +2,7 @@
 Here we go with some documentation. Each field will appear by it's name, type and description.
 
 ## Supported Unit Types
-Some elements need a concrete specification of their unit types. The supported unit types for every element is defined by it's name.
+Some elements need a concrete specification of their unit types. The supported unit types for every element is defined by it's name.  
 | Element    | Type   | Possible Values             |
 |------------|--------|-----------------------------|
 | volumeUnit | string |  liter, milliliter          |
