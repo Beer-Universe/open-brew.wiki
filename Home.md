@@ -3,12 +3,13 @@ Here we go with some documentation. Each field will appear by it's name, type an
 
 ## Supported Unit Types
 Some elements need a concrete specification of their unit types. The supported unit types for every element is defined by it's name.  
+
 | Element    | Type   | Possible Values             |
 |------------|--------|-----------------------------|
 | volumeUnit | string |  liter, milliliter          |
 | weightUnit | string | kilogram, gram              |
 | ratioUnit  | string | gramPerLiter, percent       |
-| tempUnit   | string | celsius, fahrenheit, kelvin |
+| tempUnit   | string | celsius, fahrenheit, kelvin |  
 
 ## Elements in order of their apperance
 
