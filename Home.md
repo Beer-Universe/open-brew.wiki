@@ -1,7 +1,7 @@
 #Open Brew Format Description
 All field descriptions use the format `name` `type`: Description Text
 
-## Objects in order of apperance
+## Elements in order of their apperance
 
 #### Document Body  
 | Element         | Type                    | Description                                                             |
