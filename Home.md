@@ -20,10 +20,12 @@ Here we go with some documentation. Each field will appear by it's name, type an
 | expectedResult | object                                              | Defines some attributes of the expected result. Such as amount of brewed beer, etc. |
 
 #### Author
-`alias` `string`: The brewer alias of the author  
-`forename` `string`: Forename of the author  
-`surname` `string`: Surname of the author  
-`url` `string`: Homepage of the author  
+| Element  | Type   | Description                    |
+|----------|--------|--------------------------------|
+| alias    | string | The brewer alias of the author |
+| forename | string | Forename of the author         |
+| surname  | string | Surname of the author          |
+| url      | string | Homepage of the author         |
 
 #### Expected Result
 			"expectedResult": {
