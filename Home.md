@@ -50,3 +50,5 @@ Some elements need a concrete specification of their unit types. The supported u
 |----------|--------|-----------------------------------------------|
 | language | string | Defines the language by ISO 639-1, i. e. "en" |
 | text     | string | The text value in the specified language      |
+
+#### Amount
