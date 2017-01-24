@@ -27,7 +27,7 @@ Some elements need a concrete specification of their unit types. The supported u
 |----------------|-----------------------------------------------------|-------------------------------------------------------------------------------------|
 | version        | int                                                 | Defines the version of the recipe. Every change increases the value by 1            |
 | type           | string                                              | Brew type, i. e. "Amber Lager. Do we need an enumeration here?                      |
-| name           | array [Multi Language Texts](#Multi-language-texts) | Multi language texts: Name of the recipe in multiple languages                      |
+| name           | array [Multi Language Texts](#multi-language-texts) | Multi language texts: Name of the recipe in multiple languages                      |
 | author         | object,[Expected Result](#Expected-Result)          | Provides information about the author of the current recipe                         |
 | expectedResult | object                                              | Defines some attributes of the expected result. Such as amount of brewed beer, etc. |
 
