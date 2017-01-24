@@ -45,6 +45,15 @@ Some elements need a concrete specification of their unit types. The supported u
 | address    | object   [Address](#address) | The full address of the brewery or the private brewmaster            |
 | geo        | object [Geo](#geo)           | Provides geo coordinates of the address for displaying at maps, etc. |
 
+#### Ingredients
+| Element | Type                     | Description                                                              |
+|---------|--------------------------|--------------------------------------------------------------------------|
+| water   | object  [Water](#water)  | An object that provides some data about the brewing water                |
+| yeast   | object  [Yeast](#yeast)  | The details about the yeast to use                                       |
+| grains  | array  [grain](#grain)   | This array contains all used grains and their details                    |
+| hops    | array  [hop](#hop)       | This array contains all hops and their details                           |
+| customs | array  [custom](#custom) | This array contains all custom, free definable ingredients (i. e. honey) |
+
 ## Recurring Types
 
 #### Multi language texts
