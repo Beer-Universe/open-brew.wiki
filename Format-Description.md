@@ -3,8 +3,8 @@ Here we go with some documentation. Each field will appear by it's name, type an
 
 * Supported Unit Types
 * Elements in order of their apperance
-** Document Body
-** etc.
+  * Document Body
+  * etc.
 
 ## Supported Unit Types
 Some elements need a concrete specification of their unit types. The supported unit types for the respective element are  defined below.  
