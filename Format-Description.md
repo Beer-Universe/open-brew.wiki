@@ -52,8 +52,10 @@ Some elements need a concrete specification of their unit types. The supported u
 | geo        | object [Geo](#geo)           | Provides geo coordinates of the address for displaying at maps, etc. |
 
 #### Address
+Seems like here is something to do...
 
 #### Geo
+Seems like here is something to do...
 
 #### Ingredients
 | Element | Type                     | Description                                                              |
@@ -65,16 +67,22 @@ Some elements need a concrete specification of their unit types. The supported u
 | customs | array  [custom](#custom) | This array contains all custom, free definable ingredients (i. e. honey) |
 
 #### Water
+Seems like here is something to do...
 
 #### Yeast
+Seems like here is something to do...
 
 #### Grain
+Seems like here is something to do...
 
 #### Hop
+Seems like here is something to do...
 
 #### Custom
+Seems like here is something to do...
 
 ## Recurring Types
+Seems like here is something to do...
 
 #### Multi language texts
 | Element  | Type   | Description                                   |
