@@ -1,12 +1,12 @@
 # Open Brew - Format Description  
 Here we go with some documentation. Each field will appear by it's name, type and description.
 
-* [Supported Unit Types]
-* [Elements in order of their apperance]
-  * [Document Body]
-  * [Author]
-  * [Ingredients]
-* [Recurring Types]
+* [Supported Unit Types](#supported-unit-types)
+* [Elements in order of their apperance](#elements-in-order-of-there-apperance)
+  * [Document Body](#document-body)
+  * [Author](#author)
+  * [Ingredients](#ingredients)
+* [Recurring Types](#recurring-types)
 
 ## Supported Unit Types
 Some elements need a concrete specification of their unit types. The supported unit types for the respective element are  defined below.  
