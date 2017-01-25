@@ -62,9 +62,9 @@ Seems like here is something to do...
 |---------|--------------------------|--------------------------------------------------------------------------|
 | water   | object [Water](#water)   | An object that provides some data about the brewing water                |
 | yeast   | object [Yeast](#yeast)   | The details about the yeast to use                                       |
-| grains  | array  [grain](#grain)   | This array contains all used grains and their details                    |
-| hops    | array  [hop](#hop)       | This array contains all hops and their details                           |
-| customs | array  [custom](#custom) | This array contains all custom, free definable ingredients (i. e. honey) |
+| grains  | array  [Grain](#grain)   | This array contains all used grains and their details                    |
+| hops    | array  [Hop](#hop)       | This array contains all hops and their details                           |
+| customIngredients| array  [Custom Ingredients](#custom-ingredients) | This array contains all custom, free definable ingredients (i. e. honey) |
 
 #### Water
 Seems like here is something to do...
@@ -78,7 +78,7 @@ Seems like here is something to do...
 #### Hop
 Seems like here is something to do...
 
-#### Custom
+#### Custom Ingredients
 Seems like here is something to do...
 
 ## Recurring Types
