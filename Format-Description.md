@@ -22,11 +22,11 @@ Some elements need a concrete specification of their unit types. The supported u
 |------------|--------|-----------------------------------|
 | volumeUnit | string | liter, milliliter                 |
 | weightUnit | string | kilogram, gram                    |
-| ratioUnit  | string | gramPerLiter, percent             |
+| ratioUnit  | string | gramPerLiter, percent,degreePlato |
 | tempUnit   | string | celsius, fahrenheit, kelvin       |
 | timeUnit   | string | hour, minute, second, millisecond |
 | tasteUnit  | string | ibu                               |
-| chemicalUnit| string | dh, ppm                           |
+| chemicalUnit| string | dh, ppm                          |
 
 ## Elements in order of their apperance
 #### Document Body  
