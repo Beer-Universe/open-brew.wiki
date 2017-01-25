@@ -5,8 +5,8 @@ Here we go with some documentation. Each field will appear by it's name, type an
 * [Elements in order of their apperance](#elements-in-order-of-there-apperance)
   * [Document Body](#document-body)
   * [Author](#author)
-  * [Address](#address)
-  * [Geo](#geo)
+    * [Address](#address)
+    * [Geo](#geo)
   * [Ingredients](#ingredients)
 * [Recurring Types](#recurring-types)
 
