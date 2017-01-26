@@ -59,7 +59,13 @@ Some elements need a concrete specification of their unit types. The supported u
 | geo        | object [Geo](#geo)           | Provides geo coordinates of the address for displaying at maps, etc. |
 
 #### Address
-Seems like here is something to do...
+| Element     | Type          | Description                                                              |
+|-------------|---------------|--------------------------------------------------------------------------|
+| street      | Booleanstring | Full street name without house number                                    |
+| houseNumber | string        | The housenumber with additions (i. e. "14 A")                            |
+| zip         | string        | Zip of the address, string for international use                         |
+| city        | string        | The city of the address. For multilingual citynames, use english version |
+| country     | string        | Country in english                                                       |
 
 #### Geo
 Seems like here is something to do...
