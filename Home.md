@@ -51,7 +51,7 @@ Some elements need a concrete specification of their unit types. The supported u
 | carbonDioxide      | object [Amount](#amount)                              | The little thing, that makes you burp comes up with that likely name. It's preferred to define it in gram per liter                |
 | author             | object [Author](#author)                              | Provides information about the author of the current recipe                                                                        |
 | ingredients        | object [Ingredients](#ingredients)                    | Provides every commodity you need to start brewing                                                                                 |
-| brewSteps          | array  [Brew Steps](#brew-steps)                      | Describes the hard way to glory. The steps to your own beer. And that manual and also fully automated. Automated is not so hard ;) |
+| brewing            | array  [Brewing](#brewing)                            | Describes the hard way to glory. The steps to your own beer. And that manual and also fully automated. Automated is not so hard ;) |
 
 #### Author
 | Element    | Type                         | Description                                                          |
