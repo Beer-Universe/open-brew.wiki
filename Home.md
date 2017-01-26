@@ -14,6 +14,8 @@ Here we go with some documentation. Each field will appear by it's name, type an
     * [Hop](#hop)
     * [Custom Ingredients](#custom-ingredients)
 * [Recurring Types](#recurring-types)
+  * [Multi language texts](#multi-language-texts)
+  * [Amount](#amount)
 
 ## Supported Unit Types
 Some elements need a concrete specification of their unit types. The supported unit types for the respective element are  defined below.  
