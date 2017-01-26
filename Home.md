@@ -90,7 +90,9 @@ Some elements need a concrete specification of their unit types. The supported u
 | spargingWater | object [Amount](#amount) | The part of the brewing water that is used for sparging. In German brewing that is oftentimes less than the amount of water used for mashing |
 
 #### Yeast
-Seems like here is something to do...
+| Element | Type   | Description            |
+|---------|--------|------------------------|
+| name    | string | Name of the used yeast |
 
 #### Grain
 Seems like here is something to do...
