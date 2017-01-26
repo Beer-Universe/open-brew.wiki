@@ -1,0 +1,2 @@
+#### Wanna brew the half amount of recipe?
+Here we go with some formulas for calculation the amounts of ingredients for other target beer amounts as specified in the original recipe. Are there official formulas? Help please.
