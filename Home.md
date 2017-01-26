@@ -68,7 +68,10 @@ Some elements need a concrete specification of their unit types. The supported u
 | country     | string        | Country in english                                                       |
 
 #### Geo
-Seems like here is something to do...
+| Element   | Type   | Description                                           |
+|-----------|--------|-------------------------------------------------------|
+| latitude  | number | Latitude of the address (value between -90 and 90)    |
+| longitude | number | Longitude of the address (value between -180 and 180) |
 
 #### Ingredients
 | Element | Type                     | Description                                                              |
