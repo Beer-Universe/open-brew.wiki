@@ -9,3 +9,5 @@ Maische    |maish (mash)|blabla
 Läutern    |lautering (purify)  |Extract solids from the maish
 Gärung     |fermenting          |Convert sugar to gases, or alcohol
 Brauen     |brew                |Make some tasty beverages|
+  
+Get some information here: http://braukaiser.com/wiki/index.php?title=Glossary_of_German_Brewing_Terms
