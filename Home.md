@@ -128,7 +128,11 @@ Seems like here is something to do...
 | name    | string | Name of the used yeast |
 
 #### Brewing
-Seems like here is something to do...
+| Element      | Type                                 | Description                                          |
+|--------------|--------------------------------------|------------------------------------------------------|
+| mashing      | object [Mashing](#mashing)           | Stop! Mashing Time! Here are all rest steps defined. |
+| sparging     | object [Sparging](#sparging)         | Steps for sparging                                   |
+| fermentation | object [Fermentation](#fermentation) | Steps for fermentation                               |
 
 #### Mashing
 Seems like here is something to do...
