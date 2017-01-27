@@ -101,7 +101,7 @@ Some elements need a concrete specification of their unit types. The supported u
 |---------|--------------------------|--------------------------------------------------------------------------|
 | water   | object [Water](#water)   | An object that provides some data about the brewing water                |
 | yeast   | object [Yeast](#yeast)   | The details about the yeast to use                                       |
-| grains  | array  [Grain](#grain)   | This array contains all used grains and their details                    |
+| solids  | array  [Solid](#solid)   | This array contains all used solids and their details                    |
 | hops    | array  [Hop](#hop)       | This array contains all hops and their details                           |
 | customIngredients| array  [Custom Ingredients](#custom-ingredients) | This array contains all custom, free definable ingredients (i. e. honey) |
 
@@ -117,7 +117,7 @@ Some elements need a concrete specification of their unit types. The supported u
 |---------|--------|------------------------|
 | name    | string | Name of the used yeast |
 
-#### Grain
+#### Solid
 Seems like here is something to do...
 
 #### Hop
