@@ -13,7 +13,6 @@ Here we go with some documentation. Each field will appear by it's name, type an
     * [Solid](#solid)
     * [Yeast](#yeast)
     * [Hop](#hop)
-    * [Custom Ingredients](#custom-ingredients)
   * [Brewing](#brewing)
     * [Mashing](#mashing)
     * [Sparging](#sparging)
@@ -101,9 +100,8 @@ Some elements need a concrete specification of their unit types. The supported u
 |---------|--------------------------|--------------------------------------------------------------------------|
 | water   | object [Water](#water)   | An object that provides some data about the brewing water                |
 | solids  | array  [Solid](#solid)   | This array contains all used solids and their details                    |
-| yeast   | object [Yeast](#yeast)   | The details about the yeast to use                                       |
 | hops    | array  [Hop](#hop)       | This array contains all hops and their details                           |
-| customIngredients| array  [Custom Ingredients](#custom-ingredients) | This array contains all custom, free definable ingredients (i. e. honey) |
+| yeast   | object [Yeast](#yeast)   | The details about the yeast to use                                       |
 
 #### Water
 | Element       | Type                     | Description                                                                                                                                  |
@@ -113,16 +111,13 @@ Some elements need a concrete specification of their unit types. The supported u
 #### Solid
 Seems like here is something to do...
 
+#### Hop
+Seems like here is something to do...
+
 #### Yeast
 | Element | Type   | Description            |
 |---------|--------|------------------------|
 | name    | string | Name of the used yeast |
-
-#### Hop
-Seems like here is something to do...
-
-#### Custom Ingredients
-Seems like here is something to do...
 
 #### Brewing
 Seems like here is something to do...
