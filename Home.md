@@ -21,13 +21,29 @@ Here we go with some documentation. Each field will appear by it's name, type an
   * [Multi language texts](#multi-language-texts)
   * [Amount](#amount)
 
+## Supported Solids
+| Value             | Grain Type            | Extract in Grams |
+|-------------------|-----------------------|-----------------:|
+| pilsenerMalt      | Pilsener Malz         |        800 - 840 |
+| viennaMalt        | Wiener Malz           |        800 - 820 |
+| munichMalt        | Münchner Malz         |        790 - 820 |
+| caraMalt          | Caramalz              |        720 - 750 |
+| caraMaltDark      | Caramalz, dunkel      |        720 - 760 |
+| wheatMalt         | Weizenmalz            |        800 - 820 |
+| roastedMalt       | Röstmalz              |        700 - 750 |
+| corn              | Mais                  |        800 - 810 |
+| rice              | Reis                  |              800 |
+| grainFlakes       | Getreideflocken       |        650 - 750 |
+| saccharose        | Haushaltszucker       |             1000 |
+| dryMaltExtract    | Malzextrakt (trocken) |              990 |
+| liquidMaltExtract | Flüssigmalzextrakt    |              800 |
+| honey             | Honig                 |        680 - 750 |
+
 ## Supported Unit Types
 Some elements need a concrete specification of their unit types. The supported unit types for the respective element are  defined below.  
 
 | Element    | Type   | Possible Values                         |
 |------------|--------|-----------------------------------------|
-| volumeUnit | string | liter, milliliter                       |
-| weightUnit | string | kilogram, gram                          |
 | ratioUnit  | string | gramPerLiter, percent, degreePlato      |
 | tempUnit   | string | celsius, fahrenheit, kelvin             |
 | timeUnit   | string | week, hour, minute, second, millisecond |
