@@ -4,7 +4,7 @@ While we are defining a new international standard format for beer brewing recip
 ## Mash
 German     |English             |Definition
 -------    |--------            |-------    |
-Maische    |maish (mash)        |blabla
+Maische    |mash                |blabla
 Läutern    |lautering (purify)  |Extract solids from the maish
 Gärung     |fermenting          |Convert sugar to gases, or alcohol
 Brauen     |brew                |Make some tasty beverages|
