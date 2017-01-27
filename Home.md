@@ -4,7 +4,7 @@ Here we go with some documentation. Each field will appear by it's name, type an
 ## Index
 * [Supported Solids](#supported-solids)
 * [Supported Unit Types](#supported-unit-types)
-* [Elements in order of their apperance](#elements-in-order-of-there-apperance)
+* [Elements in order of their apperance](#elements-in-order-of-their-apperance)
   * [Document Body](#document-body)
   * [Author](#author)
     * [Address](#address)
