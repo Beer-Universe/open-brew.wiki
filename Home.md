@@ -22,6 +22,7 @@ Here we go with some documentation. Each field will appear by it's name, type an
   * [Amount](#amount)
 
 ## Supported Solids
+TODO: Translate grain types and add them to "Wording"
 | Value             | Grain Type            | Extract in Grams |
 |-------------------|-----------------------|-----------------:|
 | pilsenerMalt      | Pilsener Malz         |        800 - 840 |
