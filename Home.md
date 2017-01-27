@@ -109,8 +109,6 @@ Some elements need a concrete specification of their unit types. The supported u
 | Element       | Type                     | Description                                                                                                                                  |
 |---------------|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
 | alkalinity    | object [Amount](#amount) | Defines the required, ideal alkalinity of brewing water                                                                                      |
-| mashingWater  | object [Amount](#amount) | The part of the brewing water that is used during mashing                                                                                    |
-| spargingWater | object [Amount](#amount) | The part of the brewing water that is used for sparging. In German brewing that is oftentimes less than the amount of water used for mashing |
 
 #### Yeast
 | Element | Type   | Description            |
