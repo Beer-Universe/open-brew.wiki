@@ -136,7 +136,10 @@ Seems like here is something to do...
 | fermentation | object [Fermentation](#fermentation) | Steps for fermentation                               |
 
 #### Mashing
-Seems like here is something to do...
+| Element           | Type                     | Description                                                     |
+|-------------------|--------------------------|-----------------------------------------------------------------|
+| mashInTemperature | object [Amount](#amount) | When this temperature has been reached, add solids to your mash |
+| rests             | array [Rest](#rest)      | Defines the rests at each temperature levels                    |
 
 #### Mash In Temperature
 Seems like here is something to do...
