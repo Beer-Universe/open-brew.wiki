@@ -1,6 +1,7 @@
 # Open Brew - Format Description  
 Here we go with some documentation. Each field will appear by it's name, type and description.
 
+## Index
 * [Supported Solids](#supported-solids)
 * [Supported Unit Types](#supported-unit-types)
 * [Elements in order of their apperance](#elements-in-order-of-there-apperance)
