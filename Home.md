@@ -11,7 +11,7 @@ Here we go with some documentation. Each field will appear by it's name, type an
   * [Ingredients](#ingredients)
     * [Water](#water)
     * [Yeast](#yeast)
-    * [Grain](#grain)
+    * [Solid](#solid)
     * [Hop](#hop)
     * [Custom Ingredients](#custom-ingredients)
   * [Brewing](#brewing)
