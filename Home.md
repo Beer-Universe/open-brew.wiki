@@ -60,6 +60,8 @@ Some elements need a concrete specification of their unit types. The supported u
 | encoding           | string                                                | Defines the encoding of the current json document, standard ist "UTF-8"                                                            |
 | recipeName         | string                                                | The Name of the beer brewing recipe                                                                                                |
 | recipeVersion      | number                                                | Defines the version of the recipe. Every change increases the value by 1, beginning by 1                                           |
+| createDate         | date-time                                             | Provides the date and time when this recipe has been created                                                                       |
+| changeDate         | date-time                                             | Provides the date and time of the last change to this recipe                                                                       |
 | brewStyle          | string                                                | Brew style, i. e. "Amber Lager". Freetext, too much variations here                                                                |
 | descriptions       | array  [Multi language texts](#multi-language-texts)  | Describe your recipe in a few words. Muliple languages supported                                                                   |
 | originalWort       | object [Amount](#amount)                              | The amount of original wort in your maish. Nearly always describes in percent                                                      |
@@ -104,9 +106,9 @@ Some elements need a concrete specification of their unit types. The supported u
 | yeast   | object [Yeast](#yeast)   | The details about the yeast to use                                       |
 
 #### Water
-| Element       | Type                     | Description                                                                                                                                  |
-|---------------|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| alkalinity    | object [Amount](#amount) | Defines the required, ideal alkalinity of brewing water                                                                                      |
+| Element       | Type                     | Description                                                      |
+|---------------|--------------------------|------------------------------------------------------------------|
+| alkalinity    | object [Amount](#amount) | Defines the required, ideal alkalinity of brewing water          |
 
 #### Solid
 Seems like here is something to do...
@@ -147,7 +149,7 @@ Some types are more or less often reused in open brew format.
 | text     | string | The text value in the specified language      |
 
 #### Amount
-| Element       | Type   | Description                                                                                            |
-|---------------|--------|--------------------------------------------------------------------------------------------------------|
-| amout         | number | A double-precision floating point number representing the value                                        |
+| Element       | Type   | Description                                                                                                           |
+|---------------|--------|-----------------------------------------------------------------------------------------------------------------------|
+| amout         | number | A double-precision floating point number representing the value                                                       |
 | {current}Unit | string | The unit type of the amount. For possible element names and  values see [Supported Unit Types](#supported-unit-types) |
