@@ -46,7 +46,6 @@ Some elements need a concrete specification of their unit types. The supported u
 | descriptions       | array  [Multi language texts](#multi-language-texts)  | Describe your recipe in a few words. Muliple languages supported                                                                   |
 | totalAmount        | object [Amount](#amount)                              | Describes how much beer is being expected at the end of the day                                                                    |
 | originalWort       | object [Amount](#amount)                              | The amount of original wort in your maish. Nearly always describes in percent                                                      |
-| highGravityFactor  | object [Amount](#amount)                              | Brew kettle too small? Raise this value to brew a concentrate that will be thinned down afterwards. Describes in percent           |
 | bitterness         | object [Amount](#amount)                              | Describes the bitterness of your beer. IBU is the unit                                                                             |
 | carbonDioxide      | object [Amount](#amount)                              | The little thing, that makes you burp comes up with that likely name. It's preferred to define it in gram per liter                |
 | author             | object [Author](#author)                              | Provides information about the author of the current recipe                                                                        |
@@ -65,13 +64,13 @@ Some elements need a concrete specification of their unit types. The supported u
 | geo        | object [Geo](#geo)           | Provides geo coordinates of the address for displaying at maps, etc. |
 
 #### Address
-| Element     | Type          | Description                                                              |
-|-------------|---------------|--------------------------------------------------------------------------|
-| street      | string        | Full street name without house number                                    |
-| houseNumber | string        | The housenumber with additions (i. e. "14 A")                            |
-| zip         | string        | Zip of the address, string for international use                         |
-| city        | string        | The city of the address. For multilingual citynames, use english version |
-| country     | string        | Country in english                                                       |
+| Element        | Type          | Description                                                              |
+|----------------|---------------|--------------------------------------------------------------------------|
+| street         | string        | Full street name with house number and additions (i. e. "Street 14 A")   |
+| zip            | string        | Zip of the address, string for international use                         |
+| city           | string        | The city of the address. For multilingual citynames, use english version |
+|federated State | string        | The federated state (not available in all countries) i. e. "Bavaria"     |
+| country        | string        | The name of the brewers country                                          |
 
 #### Geo
 | Element   | Type   | Description                                           |
