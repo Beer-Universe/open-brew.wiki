@@ -10,8 +10,8 @@ Here we go with some documentation. Each field will appear by it's name, type an
     * [Geo](#geo)
   * [Ingredients](#ingredients)
     * [Water](#water)
-    * [Yeast](#yeast)
     * [Solid](#solid)
+    * [Yeast](#yeast)
     * [Hop](#hop)
     * [Custom Ingredients](#custom-ingredients)
   * [Brewing](#brewing)
@@ -100,8 +100,8 @@ Some elements need a concrete specification of their unit types. The supported u
 | Element | Type                     | Description                                                              |
 |---------|--------------------------|--------------------------------------------------------------------------|
 | water   | object [Water](#water)   | An object that provides some data about the brewing water                |
-| yeast   | object [Yeast](#yeast)   | The details about the yeast to use                                       |
 | solids  | array  [Solid](#solid)   | This array contains all used solids and their details                    |
+| yeast   | object [Yeast](#yeast)   | The details about the yeast to use                                       |
 | hops    | array  [Hop](#hop)       | This array contains all hops and their details                           |
 | customIngredients| array  [Custom Ingredients](#custom-ingredients) | This array contains all custom, free definable ingredients (i. e. honey) |
 
@@ -110,13 +110,13 @@ Some elements need a concrete specification of their unit types. The supported u
 |---------------|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
 | alkalinity    | object [Amount](#amount) | Defines the required, ideal alkalinity of brewing water                                                                                      |
 
+#### Solid
+Seems like here is something to do...
+
 #### Yeast
 | Element | Type   | Description            |
 |---------|--------|------------------------|
 | name    | string | Name of the used yeast |
-
-#### Solid
-Seems like here is something to do...
 
 #### Hop
 Seems like here is something to do...
