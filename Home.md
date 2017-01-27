@@ -64,6 +64,7 @@ Some elements need a concrete specification of their unit types. The supported u
 | changeDate         | date-time                                             | Provides the date and time of the last change to this recipe                                                                       |
 | brewStyle          | string                                                | Brew style, i. e. "Amber Lager". Freetext, too much variations here                                                                |
 | descriptions       | array  [Multi language texts](#multi-language-texts)  | Describe your recipe in a few words. Muliple languages supported                                                                   |
+| matureTime         | object [Amount](#amount)                              | The expected timespan the beer needs to mature                                                                                     |
 | originalWort       | object [Amount](#amount)                              | The amount of original wort in your maish. Nearly always describes in percent                                                      |
 | bitterness         | object [Amount](#amount)                              | Describes the bitterness of your beer. IBU is the unit                                                                             |
 | carbonDioxide      | object [Amount](#amount)                              | The little thing, that makes you burp comes up with that likely name. It's preferred to define it in gram per liter                |
