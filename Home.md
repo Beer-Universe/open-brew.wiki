@@ -60,8 +60,8 @@ Some elements need a concrete specification of their unit types. The supported u
 |---------------|------------------|-----------------------------------------------------------------------------|
 | gramPerLiter  | g/L              | Defines the ratio amount of grams for each liter                            |
 | percent       | %                | Defines the ratio amount in percent (fraction of 100)                       |
-| volumePercent | % vol.           | MISSING: Has anyone a agread description?                                   |
-| degreePlato   | °P               | MISSING: Has anyone a agread description?                                   |
+| volumePercent | % vol.           | MISSING: Has anyone a good description?                                     |
+| degreePlato   | °P               | MISSING: Has anyone a good description?                                     |
 | celsius       | °C               | Temperature using Celsius skala                                             |
 | fahrenheit    | °F               | Temperature using Fahrenheit skala                                          |
 | kelvin        | °K               | Temperature using Kelvin skala                                              |
