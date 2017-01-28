@@ -45,13 +45,14 @@ TODO: Translate grain types and add them to "Wording"
 ## Supported Unit Types
 Some elements need a concrete specification of their unit types. The supported unit types for the respective element are  defined below.  
 
-| Element    | Type   | Possible Values                         |
-|------------|--------|-----------------------------------------|
-| ratioUnit  | string | gramPerLiter, percent, degreePlato      |
-| tempUnit   | string | celsius, fahrenheit, kelvin             |
-| timeUnit   | string | week, hour, minute, second, millisecond |
-| tasteUnit  | string | ibu                                     |
-| chemicalUnit| string | dh, ppm                                |
+| Element     | Type   | Possible Values                         |
+|-------------|--------|-----------------------------------------|
+| ratioUnit   | string | gramPerLiter, percent, degreePlato      |
+| tempUnit    | string | celsius, fahrenheit, kelvin             |
+| timeUnit    | string | week, hour, minute, second, millisecond |
+| tasteUnit   | string | ibu                                     |
+| chemicalUnit| string | dh, ppm                                 |
+| colorUnit   | string | srm, lovibond, ebc                      |
 
 #### Unit Type Value Description
 | Value         | Display Hint | Description                                            |
@@ -137,7 +138,7 @@ Some elements need a concrete specification of their unit types. The supported u
 | name           | string                   | Name of the used solid                                                                    |
 | type           | enum                     | Type of the used solid ([Supported Solids](#supported-solids))                            |
 | relativeAmount | object [Amount](#amount) | The relative amount in percent. All amounts found in solids-array together must yield 100 |
-| color          | object [Amount](#amount) | The color in the unit ebc. So that the final color of the beer can be calculated          |
+| color          | object [Amount](#amount) | The color in the unit type. So that the final color of the beer can be calculated         |
 
 #### Hop
 Seems like here is something to do...
