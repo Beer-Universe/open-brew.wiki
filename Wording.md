@@ -7,7 +7,8 @@ German     |English             |Definition
 Maische    |mash                |blabla
 Läutern    |lautering (purify)  |Extract solids from the maish
 Gärung     |fermenting          |Convert sugar to gases, or alcohol
-Brauen     |brew                |Make some tasty beverages|
+Brauen     |brew                |Make some tasty beverages
+Würze      |wort                |The mash after removing solids |
 
 ## Fermenting
 German     |English             |Definition
