@@ -137,7 +137,7 @@ Some elements need a concrete specification of their unit types. The supported u
 | name           | string                   | Name of the used solid                                                                    |
 | type           | enum                     | Type of the used solid ([Supported Solids](#supported-solids))                            |
 | relativeAmount | object [Amount](#amount) | The relative amount in percent. All amounts found in solids-array together must yield 100 |
-| colour         | object [Amount](#amount) | The colour in the unit ebc. So that the final colour of the beer can be calculated        |
+| color          | object [Amount](#amount) | The color in the unit ebc. So that the final color of the beer can be calculated          |
 
 #### Hop
 Seems like here is something to do...
