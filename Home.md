@@ -53,6 +53,25 @@ Some elements need a concrete specification of their unit types. The supported u
 | tasteUnit  | string | ibu                                     |
 | chemicalUnit| string | dh, ppm                                |
 
+#### Unit Type Value Description
+| Value         | Display Hint | Description                                            |
+|---------------|--------------|--------------------------------------------------------|
+| gramPerLiter  | g/L          | Defines the ratio amount of grams for each liter       |
+| percent       | %            | Defines the ratio amount in percent (fraction of 100)  |
+| volumePercent | % vol.       | MISSING: Has anyone a agread description?              |
+| degreePlato   | °P           | MISSING: Has anyone a agread description?              |
+| celsius       | °C           | Temperature using Celsius skala                        |
+| fahrenheit    | °F           | Temperature using Fahrenheit skala                     |
+| kelvin        | °K           | Temperature using Kelvin skala                         |
+| week          |              | You don't know that? Go back to school ;)              |
+| hour          |              | You don't know that? Go back to school ;)              |
+| minute        |              | You don't know that? Go back to school ;)              |
+| second        |              | You don't know that? Go back to school ;)              |
+| millisecond   |              | You don't know that? Go back to school ;)              |
+| ibu           | IBU          | International Bitterness Unit for measuring bitterness |
+| dh            | °dH          | Measuring unit for alkalinity or "hardness" of water   |
+| ppm           | ppm          | Measuring unit for alkalinity or "hardness" of water   |
+
 ## Elements in order of their apperance
 #### Document Body  
 | Element            | Type                                                  | Description                                                                                                                        |
