@@ -74,7 +74,7 @@ Some elements need a concrete specification of their unit types. The supported u
 | dh            | °dH              | Measuring unit for alkalinity or "hardness" of water                        |
 | ppm           | ppm              | Measuring unit for alkalinity or "hardness" of water                        |
 | srm           | SRM              | "Standard Reference Method" Standard color measuring unit outside of europe |
-| lovibond      | Degrees Lovibond | First, oldest and rareliest color measuring unit                            |
+| lovibond      | °L               | "Degree Lovibond" First, oldest and rareliest color measuring unit          |
 | ebc           | EBC              | "European Brewing Convention" Standard color measuring unit in europe       |
 
 ## Elements in order of their apperance
